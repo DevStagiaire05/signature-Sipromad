@@ -179,7 +179,7 @@ function getOutlookLogosHtml() {
                 ? `<a href="${safeHref}" target="_blank" style="text-decoration:none;">${logoImage}</a>`
                 : logoImage;
 
-            return `<td align="center" valign="middle" style="padding:${tdPadding}; vertical-align:middle; white-space:nowrap; line-height:${tdLineHeight}; font-size:0; mso-line-height-rule:${tdMsoLineRule};">${logoMarkup}</td>`;
+            return `<td align="center" valign="middle" style="padding:${tdPadding}; vertical-align:middle; white-space:nowrap; mso-line-height-rule:${tdMsoLineRule};">${logoMarkup}</td>`;
         })
         .join("");
 }

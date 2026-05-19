@@ -38,13 +38,13 @@
     { name: "TikTok", href: "https://www.tiktok.com/@groupesipromad/", src: "https://tselatra.com/signature/tiktok.png?v=20260220", size: 18 }
   ],
   logos: [
-    { href: "#", src: "https://tselatra.com/signature/aviation.png?v=20260220", width: 42, alt: "Aviation" },
-    { href: "#", src: "https://tselatra.com/signature/distribution.png?v=20260220", width: 42, alt: "Distribution" },
-    { href: "#", src: "https://tselatra.com/signature/immobilier.png?v=20260220", width: 40, alt: "Immobilier" },
-    { href: "#", src: "https://tselatra.com/signature/industrie.png?v=20260220", width: 40, alt: "Industrie" },
-    { href: "#", src: "https://tselatra.com/signature/gte.png?v=20260220", width: 65, alt: "GTE" },
-    { href: "#", src: "https://tselatra.com/signature/mystore.png?v=20260220", width: 73, alt: "MyStore" },
-    { href: "#", src: "https://tselatra.com/signature/silver.png?v=20260220", width: 65, alt: "Silver Wings" }
+    { href: "#", src: "https://tselatra.com/signature/aviation.png?v=20260220", width: 50, alt: "Aviation" },
+    { href: "#", src: "https://tselatra.com/signature/distribution.png?v=20260220", width: 50, alt: "Distribution" },
+    { href: "#", src: "https://tselatra.com/signature/immobilier.png?v=20260220", width: 48, alt: "Immobilier" },
+    { href: "#", src: "https://tselatra.com/signature/industrie.png?v=20260220", width: 48, alt: "Industrie" },
+    { href: "#", src: "https://tselatra.com/signature/gte.png?v=20260220", width: 72, alt: "GTE" },
+    { href: "#", src: "https://tselatra.com/signature/mystore.png?v=20260220", width: 80, alt: "MyStore" },
+    { href: "#", src: "https://tselatra.com/signature/silver.png?v=20260220", width: 75, alt: "Silver Wings" }
   ]
 };
 

@@ -52,12 +52,12 @@ function getOutlookLogosHtml() {
     const safeSrc = getSafeImageUrl(logo.src);
     const safeAlt = escapeHtml(logo.alt || "");
     const defaultWidth = Number(logo.width) > 0 ? Number(logo.width) : 40;
-    const alignedWidth = index < 4 ? Math.max(defaultWidth, 52) : defaultWidth;
+    const alignedWidth = defaultWidth;
     const logoImage = `<img src="${safeSrc}" width="${alignedWidth}" border="0" style="display:block; width:${alignedWidth}px; height:auto; border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic;" alt="${safeAlt}">`;
     const logoMarkup = Boolean(window.SIGNATURE_CONFIG.enableLogoLinks) && safeHref !== "#"
       ? `<a href="${safeHref}" target="_blank" style="text-decoration:none;">${logoImage}</a>`
       : logoImage;
-    return `<td align="center" valign="middle" style="padding:3px 20px; vertical-align:middle; line-height:0px; font-size:0px;">${logoMarkup}</td>`;
+    return `<td align="center" valign="middle" style="padding:3px 20px; vertical-align:middle;">${logoMarkup}</td>`;
   }).join("");
 }
 
@@ -121,7 +121,6 @@ function buildOutlookSignatureHtml(params) {
         </table>
       </td>
     </tr>
-    <tr><td colspan="2" height="12"></td></tr>
     <tr>
       <td colspan="2" align="center">
         <table cellpadding="0" cellspacing="0" border="0" role="presentation" align="center" width="${layoutWidth}" style="width:${layoutWidth}px; text-align:center; margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">
