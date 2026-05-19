@@ -173,7 +173,7 @@ function getOutlookLogosHtml() {
             const tdPadding = isFirstFour ? "2px 8px 0 8px" : "0 8px";
             const tdLineHeight = isFirstFour ? "1" : "0";
             const tdMsoLineRule = isFirstFour ? "at-least" : "exactly";
-            const logoImage = `<img src="${safeSrc}" width="${outlookWidth}" border="0" style="display:block; width:${outlookWidth}px; height:auto; border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; mso-width-percent:0;" alt="${safeAlt}">`;
+            const logoImage = `<img src="${safeSrc}" width="${outlookWidth}" border="0" style="display:block; width:${outlookWidth}px; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; mso-width-percent:0;" alt="${safeAlt}">`;
             const linksEnabled = Boolean(window.SIGNATURE_CONFIG.enableLogoLinks);
             const logoMarkup = linksEnabled && safeHref !== "#"
                 ? `<a href="${safeHref}" target="_blank" style="text-decoration:none;">${logoImage}</a>`

@@ -57,7 +57,7 @@ function getOutlookLogosHtml() {
     const logoMarkup = Boolean(window.SIGNATURE_CONFIG.enableLogoLinks) && safeHref !== "#"
       ? `<a href="${safeHref}" target="_blank" style="text-decoration:none;">${logoImage}</a>`
       : logoImage;
-    return `<td align="center" valign="middle" style="padding:0 20px; vertical-align:middle; white-space:nowrap; line-height:0; font-size:0;">${logoMarkup}</td>`;
+    return `<td align="center" valign="middle" style="padding:3px 20px; vertical-align:middle; line-height:0px; font-size:0px;">${logoMarkup}</td>`;
   }).join("");
 }
 
