@@ -113,10 +113,12 @@ function buildOutlookSignatureHtml(params) {
     </tr>
     <tr><td colspan="2" height="8"></td></tr>
     <tr>
-      <td colspan="2" align="center">
-        <table cellpadding="0" cellspacing="0" border="0" role="presentation" width="${bannerWidth}" style="width:${bannerWidth}px; border:1px solid ${bannerFrameBorderColor}; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">
+      <td colspan="2" align="center" width="${bannerWidth}" style="width:${bannerWidth}px; max-width:${bannerWidth}px;">
+        <table cellpadding="0" cellspacing="0" border="0" role="presentation" width="${bannerWidth}" style="width:${bannerWidth}px; max-width:${bannerWidth}px; border:1px solid ${bannerFrameBorderColor}; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;">
           <tr>
-            <td style="padding:0; line-height:0; font-size:0; mso-line-height-rule:exactly;"><img src="${safeBannerImageSrc}" width="${bannerWidth}" border="0" style="display:block; width:${bannerWidth}px; height:auto; border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic;" alt=""></td>
+            <td style="padding:0; line-height:0; font-size:0; mso-line-height-rule:exactly;">
+                 <img src="${safeBannerImageSrc}" width="${bannerWidth}" border="0" style="display:block; width:${bannerWidth}px; max-width:${bannerWidth}px; height:auto; border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic;" alt="">
+            </td>
           </tr>
         </table>
       </td>
