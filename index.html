@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur Signature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Styles/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Générateur de Signature SIPROMAD</h2>
+
+    <div class="form-section">
+      <div class="form-field">
+        <input type="text" id="name" placeholder="Nom complet" maxlength="50" autocomplete="off" autofocus>
+        <p id="alert-name" class="field-alert is-hidden">* Veuillez remplir ce champ.</p>
+      </div>
+      <div class="form-field">
+        <input type="text" id="role" placeholder="Poste" maxlength="80" autocomplete="off">
+        <p id="alert-role" class="field-alert is-hidden">* Veuillez remplir ce champ.</p>
+      </div>
+      <div class="form-field">
+        <select id="subsidiary" aria-label="Filiale d'appartenance">
+          <option value="Groupe Sipromad" selected>Groupe Sipromad</option>
+          <option value="Aviation">Aviation</option>
+          <option value="Distribution">Distribution</option>
+          <option value="Immobilier">Immobilier</option>
+          <option value="Industrie">Industrie</option>
+          <option value="Gte">Gte</option>
+          <option value="MyStore">MyStore</option>
+          <option value="Silver Wings">Silver Wings</option>
+          <option value="Trapmad">Trapmad</option>
+          <option value="Spah">Spah</option>
+        </select>
+        <p id="alert-subsidiary" class="field-alert is-hidden">* Veuillez remplir ce champ.</p>
+      </div>
+      <div class="form-field">
+        <input type="email" id="email" placeholder="Email" maxlength="100" autocomplete="off">
+        <p id="alert-email" class="field-alert is-hidden">* Veuillez remplir ce champ.</p>
+      </div>
+      <div class="form-field">
+        <input type="text" id="phone" placeholder="Téléphone" maxlength="25" inputmode="tel" autocomplete="off">
+        <p id="alert-phone" class="field-alert is-hidden">* Veuillez remplir ce champ.</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn btn-generate" onclick="generateSignature()">Générer</button>
+      <!-- <button id="btn-outlook" class="btn btn-outlook is-hidden" onclick="copyHyperlinkSignatureForOutlook()">Copier version Outlook (hypertexte)</button> -->
+      <button id="btn-share-html" class="btn btn-share is-hidden" onclick="downloadShareableSignatureHtml()">Télécharger page HTML partageable</button>
+    </div>
+
+    <h3>Aperçu :</h3>
+    <div id="preview" class="preview-box"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="JScript/config.js"></script>
+  <script src="JScript/clipboard-utils.js"></script>
+  <script src="JScript/preview-signature.js"></script>
+  <script src="JScript/outlook-export.js"></script>
+  <script src="JScript/share-export.js"></script>
+</body>
+</html>
